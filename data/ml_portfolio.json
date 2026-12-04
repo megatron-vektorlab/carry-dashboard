@@ -2,10 +2,10 @@
   "current_symbol": "BTC/USDT",
   "quantity": 0.015389821879740546,
   "initial_usd": 1000.0,
-  "current_value_usd": 873.18,
+  "current_value_usd": 793.92,
   "entry_price": 64978.01,
-  "pnl_usd": -126.82,
-  "pnl_pct": -12.68,
+  "pnl_usd": -206.08,
+  "pnl_pct": -20.61,
   "total_fees_paid": 0,
   "total_trades": 0,
   "started_at": "2026-08-09T11:34:09.019392+00:00",
@@ -504,6 +504,11 @@
     {
       "timestamp": "2026-12-03T06:01:10.771520+00:00",
       "value_usd": 873.18,
+      "symbol": "BTC/USDT"
+    },
+    {
+      "timestamp": "2026-12-04T06:01:10.800016+00:00",
+      "value_usd": 793.92,
       "symbol": "BTC/USDT"
     }
   ]
