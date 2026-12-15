@@ -1,8 +1,8 @@
 {
   "initial": 1000.0,
-  "equity": 1061.9728170266956,
+  "equity": 1062.114126165707,
   "start_ms": 1781560318142,
-  "last_update_ms": 1797228004199,
+  "last_update_ms": 1797314404362,
   "last_rebalance_ms": 1794808803753,
   "book": {
     "BTC": "hyperliquid",
@@ -20,7 +20,7 @@
     "LINK": 0.06,
     "ETH": 0.06
   },
-  "cum_funding": 44.0415976248701,
-  "cum_coll": 23.083818017190826,
+  "cum_funding": 44.05197708169052,
+  "cum_coll": 23.214747699381803,
   "cum_cost": 5.152598615366324
 }
