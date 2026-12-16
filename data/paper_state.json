@@ -1,26 +1,26 @@
 {
   "initial": 1000.0,
-  "equity": 1062.114126165707,
+  "equity": 1061.3772926822542,
   "start_ms": 1781560318142,
-  "last_update_ms": 1797314404362,
-  "last_rebalance_ms": 1794808803753,
+  "last_update_ms": 1797400804219,
+  "last_rebalance_ms": 1797400804219,
   "book": {
+    "LINK": "hyperliquid",
     "BTC": "hyperliquid",
     "NEAR": "hyperliquid",
-    "XRP": "binance",
-    "LTC": "hyperliquid",
-    "LINK": "hyperliquid",
-    "ETH": "hyperliquid"
+    "ETH": "hyperliquid",
+    "BNB": "bybit",
+    "LTC": "bybit"
   },
   "book_apys": {
-    "BTC": 0.1,
-    "NEAR": 0.08,
-    "XRP": 0.07,
-    "LTC": 0.07,
     "LINK": 0.06,
-    "ETH": 0.06
+    "BTC": 0.06,
+    "NEAR": 0.06,
+    "ETH": 0.05,
+    "BNB": 0.03,
+    "LTC": 0.02
   },
-  "cum_funding": 44.05197708169052,
-  "cum_coll": 23.214747699381803,
-  "cum_cost": 5.152598615366324
+  "cum_funding": 44.24661397389161,
+  "cum_coll": 23.34571705614272,
+  "cum_cost": 6.215038347780993
 }

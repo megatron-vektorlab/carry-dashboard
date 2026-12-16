@@ -165,3 +165,4 @@ time,equity,funding_pct,coll_pct,note,book
 2026-12-13 06:00 UTC,1061.69,0.01,0.0123,accrued 1.00d,BTC@hyperliquid; NEAR@hyperliquid; XRP@binance; LTC@hyperliquid; LINK@hyperliquid; ETH@hyperliquid
 2026-12-14 06:00 UTC,1061.97,0.0146,0.0123,accrued 1.00d,BTC@hyperliquid; NEAR@hyperliquid; XRP@binance; LTC@hyperliquid; LINK@hyperliquid; ETH@hyperliquid
 2026-12-15 06:00 UTC,1062.11,0.001,0.0123,accrued 1.00d,BTC@hyperliquid; NEAR@hyperliquid; XRP@binance; LTC@hyperliquid; LINK@hyperliquid; ETH@hyperliquid
+2026-12-16 06:00 UTC,1061.38,0.0183,0.0123,accrued 1.00d; REBALANCED (4 legs changed),LINK@hyperliquid; BTC@hyperliquid; NEAR@hyperliquid; ETH@hyperliquid; BNB@bybit; LTC@bybit
